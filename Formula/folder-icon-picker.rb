@@ -18,9 +18,10 @@ class FolderIconPicker < Formula
 
   def caveats
     <<~EOS
-      To add the app to ~/Applications and the "Set Folder Icon…" Quick Action to Finder, run:
+      To copy the app to ~/Applications and add the "Set Folder Icon…" Quick Action to Finder, run:
         folder-icon-picker setup
 
+      Run it again after each `brew upgrade` to update your copy.
       Then right-click a folder → Quick Actions → Set Folder Icon…
       Before `brew uninstall`, run `folder-icon-picker unsetup` to remove them again.
     EOS
