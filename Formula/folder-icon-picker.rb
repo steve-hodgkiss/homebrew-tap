@@ -1,8 +1,8 @@
 class FolderIconPicker < Formula
   desc "Finder Quick Action to set folder icons from your icon library or macOSicons.com"
   homepage "https://github.com/steve-hodgkiss/folder-icon-picker"
-  url "https://github.com/steve-hodgkiss/folder-icon-picker/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "fb8d8bcf435ed575fd2483cea8581ad4247cac6cc3893276dc24ba823271d121"
+  url "https://github.com/steve-hodgkiss/folder-icon-picker/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "7e258ef8371ad16506d0b9c3ed17d5227ca6322b21a7ba971e5139729ccea061"
   license "MIT"
   head "https://github.com/steve-hodgkiss/folder-icon-picker.git", branch: "main"
 
