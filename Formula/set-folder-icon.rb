@@ -2,7 +2,7 @@ class SetFolderIcon < Formula
   desc "Finder Quick Action to set folder icons from your icon library or macOSicons.com"
   homepage "https://github.com/steve-hodgkiss/set-folder-icon"
   url "https://github.com/steve-hodgkiss/set-folder-icon/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "1c8c31df32b0b94f0ae515264548732803d3fd3770f0e870a894defc73a900a4"
   license "MIT"
   head "https://github.com/steve-hodgkiss/set-folder-icon.git", branch: "main"
 
