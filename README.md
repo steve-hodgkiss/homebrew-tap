@@ -10,7 +10,7 @@ brew tap steve-hodgkiss/tap
 |---|---|
 | [folder-icon-picker](https://github.com/steve-hodgkiss/folder-icon-picker) | Finder Quick Action to set folder icons from your iCloud icon library or macOSicons.com, with Apple Intelligence search ideas |
 
-## Folder Icon Picker
+## Set Folder Icon
 
 ```bash
 brew install steve-hodgkiss/tap/folder-icon-picker
