@@ -1,8 +1,8 @@
 class FolderIconPicker < Formula
   desc "Finder Quick Action to set folder icons from your icon library or macOSicons.com"
   homepage "https://github.com/steve-hodgkiss/folder-icon-picker"
-  url "https://github.com/steve-hodgkiss/folder-icon-picker/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "53b95c888647196dba8ccf2723dd263e3265c82b94033c744114b817b5ff6f59"
+  url "https://github.com/steve-hodgkiss/folder-icon-picker/archive/refs/tags/v1.3.1.tar.gz"
+  sha256 "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed"
   license "MIT"
   head "https://github.com/steve-hodgkiss/folder-icon-picker.git", branch: "main"
 
@@ -10,7 +10,8 @@ class FolderIconPicker < Formula
 
   def install
     system "./build.sh", buildpath/"build"
-    prefix.install "build/Set Folder Icon.app"
+    # In a .noindex folder so Spotlight lists only the copy setup makes in ~/Applications.
+    (prefix/"app.noindex").install "build/Set Folder Icon.app"
     prefix.install "Set Folder Icon.workflow"
     inreplace "folder-icon-picker", "@@SHARE@@", opt_prefix.to_s
     bin.install "folder-icon-picker"
@@ -29,8 +30,8 @@ class FolderIconPicker < Formula
 
   test do
     assert_match "setup", shell_output("#{bin}/folder-icon-picker --help")
-    assert_predicate prefix/"Set Folder Icon.app/Contents/MacOS/FolderIconPicker", :executable?
+    assert_predicate prefix/"app.noindex/Set Folder Icon.app/Contents/MacOS/FolderIconPicker", :executable?
     (testpath/"Demo").mkpath
-    system prefix/"Set Folder Icon.app/Contents/MacOS/FolderIconPicker", "--remove", testpath/"Demo"
+    system prefix/"app.noindex/Set Folder Icon.app/Contents/MacOS/FolderIconPicker", "--remove", testpath/"Demo"
   end
 end
