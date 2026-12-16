@@ -8,13 +8,15 @@ brew tap steve-hodgkiss/tap
 
 | Formula | What it does |
 |---|---|
-| [folder-icon-picker](https://github.com/steve-hodgkiss/folder-icon-picker) | Finder Quick Action to set folder icons from your iCloud icon library or macOSicons.com, with Apple Intelligence search ideas |
+| [set-folder-icon](https://github.com/steve-hodgkiss/set-folder-icon) | Finder Quick Action to set folder icons from your iCloud icon library or macOSicons.com, with Apple Intelligence search ideas |
 
 ## Set Folder Icon
 
 ```bash
-brew install steve-hodgkiss/tap/folder-icon-picker
-folder-icon-picker setup
+brew install steve-hodgkiss/tap/set-folder-icon
+set-folder-icon setup
 ```
 
-To remove it: `folder-icon-picker unsetup && brew uninstall folder-icon-picker`.
+To remove it: `set-folder-icon unsetup && brew uninstall set-folder-icon`.
+
+Formerly `folder-icon-picker`: `brew upgrade` moves existing installs to the new name.
